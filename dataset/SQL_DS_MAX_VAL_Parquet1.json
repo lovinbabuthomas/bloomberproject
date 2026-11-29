@@ -1,0 +1,19 @@
+{
+	"name": "SQL_DS_MAX_VAL_Parquet1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "SQL_LS_MAX_VAL_Parquet1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "bloomstorage"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}

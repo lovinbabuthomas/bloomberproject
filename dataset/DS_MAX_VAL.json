@@ -1,0 +1,12 @@
+{
+	"name": "DS_MAX_VAL",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_MAX_VAL",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	}
+}
