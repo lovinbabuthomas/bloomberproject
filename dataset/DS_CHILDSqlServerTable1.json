@@ -1,0 +1,20 @@
+{
+	"name": "DS_CHILDSqlServerTable1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_CHILDSqlServerTable1",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"schemaname": {
+				"type": "string"
+			},
+			"tablename": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	}
+}
