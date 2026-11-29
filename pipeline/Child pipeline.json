@@ -102,7 +102,10 @@
 							"outputs": [
 								{
 									"referenceName": "SQL_DS_MAX_VAL_Parquet1",
-									"type": "DatasetReference"
+									"type": "DatasetReference",
+									"parameters": {
+										"Table_Name": "@pipeline().parameters.TableName"
+									}
 								}
 							]
 						},
