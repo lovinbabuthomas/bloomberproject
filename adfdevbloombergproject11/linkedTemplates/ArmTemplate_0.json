@@ -187,8 +187,8 @@
 				"typeProperties": {
 					"server": "[parameters('LS_CHILDSqlServerTable1_properties_typeProperties_server')]",
 					"database": "[parameters('LS_CHILDSqlServerTable1_properties_typeProperties_database')]",
-					"encrypt": "mandatory",
-					"trustServerCertificate": false,
+					"encrypt": "optional",
+					"trustServerCertificate": true,
 					"authenticationType": "SQL",
 					"userName": "[parameters('LS_CHILDSqlServerTable1_properties_typeProperties_userName')]",
 					"password": {
@@ -216,7 +216,7 @@
 					"server": "[parameters('LS_MAX_VAL_properties_typeProperties_server')]",
 					"database": "[parameters('LS_MAX_VAL_properties_typeProperties_database')]",
 					"encrypt": "optional",
-					"trustServerCertificate": false,
+					"trustServerCertificate": true,
 					"authenticationType": "SQL",
 					"userName": "[parameters('LS_MAX_VAL_properties_typeProperties_userName')]",
 					"password": {
@@ -244,7 +244,7 @@
 					"server": "[parameters('LS_SqlServerParent_properties_typeProperties_server')]",
 					"database": "[parameters('LS_SqlServerParent_properties_typeProperties_database')]",
 					"encrypt": "optional",
-					"trustServerCertificate": false,
+					"trustServerCertificate": true,
 					"authenticationType": "SQL",
 					"userName": "[parameters('LS_SqlServerParent_properties_typeProperties_userName')]",
 					"password": {
@@ -272,7 +272,7 @@
 					"server": "[parameters('LS_SqlServerTable1_properties_typeProperties_server')]",
 					"database": "[parameters('LS_SqlServerTable1_properties_typeProperties_database')]",
 					"encrypt": "optional",
-					"trustServerCertificate": false,
+					"trustServerCertificate": true,
 					"authenticationType": "SQL",
 					"userName": "[parameters('LS_SqlServerTable1_properties_typeProperties_userName')]",
 					"password": {
@@ -299,8 +299,8 @@
 				"typeProperties": {
 					"server": "[parameters('storeprocedure_properties_typeProperties_server')]",
 					"database": "[parameters('storeprocedure_properties_typeProperties_database')]",
-					"encrypt": "mandatory",
-					"trustServerCertificate": false,
+					"encrypt": "optional",
+					"trustServerCertificate": true,
 					"authenticationType": "SQL",
 					"userName": "[parameters('storeprocedure_properties_typeProperties_userName')]",
 					"password": {
