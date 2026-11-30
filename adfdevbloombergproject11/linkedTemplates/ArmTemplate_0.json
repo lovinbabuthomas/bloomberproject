@@ -187,7 +187,7 @@
 				"typeProperties": {
 					"server": "[parameters('LS_CHILDSqlServerTable1_properties_typeProperties_server')]",
 					"database": "[parameters('LS_CHILDSqlServerTable1_properties_typeProperties_database')]",
-					"encrypt": "optional",
+					"encrypt": "mandatory",
 					"trustServerCertificate": true,
 					"authenticationType": "SQL",
 					"userName": "[parameters('LS_CHILDSqlServerTable1_properties_typeProperties_userName')]",
@@ -546,6 +546,10 @@
 									"typeProperties": {
 										"source": {
 											"type": "SqlServerSource",
+											"sqlReaderQuery": {
+												"value": "@concat(\n    'SELECT * FROM ',\n    pipeline().parameters.TableSchema, '.', pipeline().parameters.TableName,\n    if(\n        equals(pipeline().parameters.LastLoadValue, null),\n        '', \n        concat(\n            ' WHERE ', pipeline().parameters.WatermarkColumn,\n            ' > ''', pipeline().parameters.LastLoadValue, ''''\n        )\n    )\n)\n",
+												"type": "Expression"
+											},
 											"queryTimeout": "02:00:00",
 											"partitionOption": "None"
 										},
