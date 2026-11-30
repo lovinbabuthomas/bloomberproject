@@ -122,9 +122,6 @@
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
 					},
-					"LS_SqlServerParent_password": {
-						"value": "[parameters('LS_SqlServerParent_password')]"
-					},
 					"SQL_LS_MAX_VAL_Parquet1_accountKey": {
 						"value": "[parameters('SQL_LS_MAX_VAL_Parquet1_accountKey')]"
 					},
@@ -134,20 +131,14 @@
 					"LS_MAX_VAL_password": {
 						"value": "[parameters('LS_MAX_VAL_password')]"
 					},
+					"LS_SqlServerParent_password": {
+						"value": "[parameters('LS_SqlServerParent_password')]"
+					},
 					"LS_SqlServerTable1_password": {
 						"value": "[parameters('LS_SqlServerTable1_password')]"
 					},
 					"storeprocedure_password": {
 						"value": "[parameters('storeprocedure_password')]"
-					},
-					"LS_SqlServerParent_properties_typeProperties_server": {
-						"value": "[parameters('LS_SqlServerParent_properties_typeProperties_server')]"
-					},
-					"LS_SqlServerParent_properties_typeProperties_database": {
-						"value": "[parameters('LS_SqlServerParent_properties_typeProperties_database')]"
-					},
-					"LS_SqlServerParent_properties_typeProperties_userName": {
-						"value": "[parameters('LS_SqlServerParent_properties_typeProperties_userName')]"
 					},
 					"SQL_LS_MAX_VAL_Parquet1_properties_typeProperties_url": {
 						"value": "[parameters('SQL_LS_MAX_VAL_Parquet1_properties_typeProperties_url')]"
@@ -169,6 +160,15 @@
 					},
 					"LS_MAX_VAL_properties_typeProperties_userName": {
 						"value": "[parameters('LS_MAX_VAL_properties_typeProperties_userName')]"
+					},
+					"LS_SqlServerParent_properties_typeProperties_server": {
+						"value": "[parameters('LS_SqlServerParent_properties_typeProperties_server')]"
+					},
+					"LS_SqlServerParent_properties_typeProperties_database": {
+						"value": "[parameters('LS_SqlServerParent_properties_typeProperties_database')]"
+					},
+					"LS_SqlServerParent_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SqlServerParent_properties_typeProperties_userName')]"
 					},
 					"LS_SqlServerTable1_properties_typeProperties_server": {
 						"value": "[parameters('LS_SqlServerTable1_properties_typeProperties_server')]"
