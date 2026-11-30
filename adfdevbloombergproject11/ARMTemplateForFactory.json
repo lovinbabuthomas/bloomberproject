@@ -387,7 +387,8 @@
 								"referenceName": "DS_SqlServerTable1",
 								"type": "DatasetReference",
 								"parameters": {}
-							}
+							},
+							"firstRowOnly": false
 						}
 					},
 					{
@@ -623,7 +624,7 @@
 				"typeProperties": {
 					"server": "[parameters('LS_MAX_VAL_properties_typeProperties_server')]",
 					"database": "[parameters('LS_MAX_VAL_properties_typeProperties_database')]",
-					"encrypt": "mandatory",
+					"encrypt": "optional",
 					"trustServerCertificate": false,
 					"authenticationType": "SQL",
 					"userName": "[parameters('LS_MAX_VAL_properties_typeProperties_userName')]",
