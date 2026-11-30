@@ -1,0 +1,75 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevbloombergproject11"
+		},
+		"LS_CHILDSqlServerTable1_password": {
+			"value": ""
+		},
+		"LS_MAX_VAL_password": {
+			"value": ""
+		},
+		"LS_SqlServerParent_password": {
+			"value": ""
+		},
+		"LS_SqlServerTable1_password": {
+			"value": ""
+		},
+		"SQL_LS_MAX_VAL_Parquet1_accountKey": {
+			"value": ""
+		},
+		"storeprocedure_password": {
+			"value": ""
+		},
+		"LS_CHILDSqlServerTable1_properties_typeProperties_server": {
+			"value": "DESKTOP-FONS71K\\SQLEXPRESS"
+		},
+		"LS_CHILDSqlServerTable1_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_CHILDSqlServerTable1_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_MAX_VAL_properties_typeProperties_server": {
+			"value": "DESKTOP-FONS71K\\SQLEXPRESS"
+		},
+		"LS_MAX_VAL_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_MAX_VAL_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SqlServerParent_properties_typeProperties_server": {
+			"value": "DESKTOP-FONS71K\\SQLEXPRESS"
+		},
+		"LS_SqlServerParent_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_SqlServerParent_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SqlServerTable1_properties_typeProperties_server": {
+			"value": "DESKTOP-FONS71K\\SQLEXPRESS"
+		},
+		"LS_SqlServerTable1_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_SqlServerTable1_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"SQL_LS_MAX_VAL_Parquet1_properties_typeProperties_url": {
+			"value": "https://adlsdevbloombergproject1.dfs.core.windows.net/"
+		},
+		"storeprocedure_properties_typeProperties_server": {
+			"value": "DESKTOP-FONS71K\\SQLEXPRESS"
+		},
+		"storeprocedure_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"storeprocedure_properties_typeProperties_userName": {
+			"value": "sa"
+		}
+	}
+}
