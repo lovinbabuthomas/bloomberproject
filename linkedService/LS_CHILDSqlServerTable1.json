@@ -7,11 +7,11 @@
 		"typeProperties": {
 			"server": "DESKTOP-FONS71K\\SQLEXPRESS",
 			"database": "SQLMIGRATION",
-			"encrypt": "mandatory",
-			"trustServerCertificate": false,
+			"encrypt": "optional",
+			"trustServerCertificate": true,
 			"authenticationType": "SQL",
 			"userName": "sa",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJmMWFhYjc4OC03OGZiLTRjMWMtODBjOS02ZGQzZTUxOTkxOGUiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJhYzZjODRjZC05YjlmLTRmNDUtOTdhZS1kMzg4OTZiNzJhY2EiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "integrationRuntime2",
